@@ -23,4 +23,4 @@ On souhaite développer un programme en Python pour étudier le transfert thermi
 
 ## Exécution
 
-`python transfert_de_chaleur.py`
+`python transfert_thermique.py`
